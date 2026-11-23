@@ -1,3 +1,10 @@
+# rsvpportraits.com (domain alias on this Netlify site) forwards to the RSVP Portraits page.
+# Must stay first: the first matching rule wins. Query strings (UTMs) carry over.
+http://rsvpportraits.com/*          https://www.michaelsilvano.com/rsvp-portraits  301!
+https://rsvpportraits.com/*         https://www.michaelsilvano.com/rsvp-portraits  301!
+http://www.rsvpportraits.com/*      https://www.michaelsilvano.com/rsvp-portraits  301!
+https://www.rsvpportraits.com/*     https://www.michaelsilvano.com/rsvp-portraits  301!
+
 # Redirects from old Wix site URLs to new site
 # Format: old-path  new-path  status-code
 
